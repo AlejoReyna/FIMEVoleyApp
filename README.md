@@ -1,9 +1,17 @@
 # FIME Vóley Pro
 
-Aplicación Android para llevar el marcador en vivo, consultar estadísticas y administrar las rutinas y la plantilla de un equipo de voleibol. El proyecto usa Kotlin, Jetpack Compose y Room.
+App Android para llevar el marcador de voleibol en vivo, consultar estadísticas de partidos y administrar rutinas y jugadores. Usa Kotlin, Jetpack Compose y Room.
 
-## Restaurar el proyecto
+## Instalar en Android
 
-Descarga la imagen cifrada desde la [versión v1.0.0](https://github.com/AlejoReyna/FIMEVoleyApp/releases/tag/v1.0.0). Ábrela en macOS con la clave del respaldo y extrae `FIME-VoleyPro-respaldo.tar.gz`.
+Descarga el [APK de FIME Vóley Pro](https://github.com/AlejoReyna/FIMEVoleyApp/releases/download/app-v1.0.0/FIME-Voley-Pro-v1.0.0.apk) en un dispositivo con Android 8.0 o posterior y abre el archivo para instalarlo.
 
-El archivo incluye el código fuente, el APK, la base SQLite, la documentación, las capturas, la presentación y el video de defensa.
+## Compilar desde el código
+
+Abre el proyecto en Android Studio e instala Android SDK 36. Para compilar el APK de depuración y correr las pruebas, ejecuta:
+
+```sh
+./gradlew assembleDebug testDebugUnitTest
+```
+
+Gradle genera el APK en `app/build/outputs/apk/debug/app-debug.apk`. La app inicia con datos de ejemplo y los guarda localmente en SQLite.
